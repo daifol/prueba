@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "nombre": "Mini Aspiradora Portátil",
+    "precio": 14990,
+    "precioAnterior": 19990,
+    "stock": 12,
+    "categoria": "hogar",
+    "badge": "OFERTA",
+    "imagen": "https://picsum.photos/400/400?random=1"
+  },
+  {
+    "id": 2,
+    "nombre": "Lámpara LED Inteligente",
+    "precio": 8990,
+    "precioAnterior": 12990,
+    "stock": 20,
+    "categoria": "electronica",
+    "badge": "NUEVO",
+    "imagen": "https://picsum.photos/400/400?random=2"
+  },
+  {
+    "id": 3,
+    "nombre": "Taladro Inalámbrico",
+    "precio": 45990,
+    "precioAnterior": 59990,
+    "stock": 8,
+    "categoria": "herramientas",
+    "badge": "HOT",
+    "imagen": "https://picsum.photos/400/400?random=3"
+  },
+  {
+    "id": 4,
+    "nombre": "Cámara WiFi HD",
+    "precio": 24990,
+    "precioAnterior": 32990,
+    "stock": 15,
+    "categoria": "automatizacion",
+    "badge": "TOP",
+    "imagen": "https://picsum.photos/400/400?random=4"
+  },
+  {
+    "id": 5,
+    "nombre": "Enchufe Inteligente WiFi",
+    "precio": 6990,
+    "precioAnterior": 9990,
+    "stock": 35,
+    "categoria": "automatizacion",
+    "badge": "OFERTA",
+    "imagen": "https://picsum.photos/400/400?random=5"
+  },
+  {
+    "id": 6,
+    "nombre": "Juego de Destornilladores",
+    "precio": 5990,
+    "precioAnterior": 8990,
+    "stock": 40,
+    "categoria": "herramientas",
+    "badge": "MAS VENDIDO",
+    "imagen": "https://picsum.photos/400/400?random=6"
+  },
+  {
+    "id": 7,
+    "nombre": "Freidora de Aire",
+    "precio": 79990,
+    "precioAnterior": 99990,
+    "stock": 5,
+    "categoria": "hogar",
+    "badge": "HOT",
+    "imagen": "https://picsum.photos/400/400?random=7"
+  },
+  {
+    "id": 8,
+    "nombre": "Auriculares Bluetooth",
+    "precio": 17990,
+    "precioAnterior": 24990,
+    "stock": 22,
+    "categoria": "electronica",
+    "badge": "OFERTA",
+    "imagen": "https://picsum.photos/400/400?random=8"
+  },
+  {
+    "id": 9,
+    "nombre": "Smartwatch Deportivo",
+    "precio": 32990,
+    "precioAnterior": 42990,
+    "stock": 18,
+    "categoria": "electronica",
+    "badge": "TOP",
+    "imagen": "https://picsum.photos/400/400?random=9"
+  },
+  {
+    "id": 10,
+    "nombre": "Kit Sensor Movimiento",
+    "precio": 12990,
+    "precioAnterior": 16990,
+    "stock": 10,
+    "categoria": "automatizacion",
+    "badge": "NUEVO",
+    "imagen": "https://picsum.photos/400/400?random=10"
+  }
+]
